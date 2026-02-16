@@ -1,0 +1,5 @@
+name: Java 17 Configuration
+description: OpenRewrite configuration for Java 17 LTS project
+recipeList:
+  - org.openrewrite.java.cleanup.NoValueOf
+  - org.openrewrite.java.cleanup.RemoveUnusedImports
